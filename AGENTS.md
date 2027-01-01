@@ -1,4 +1,4 @@
-# CLAUDE.md — @sektek/synaptik-express
+# @sektek/synaptik-express
 
 Express middleware adapter for `@sektek/synaptik`. `HttpGateway` is an Express middleware that extracts an `Event` from an HTTP request, invokes a handler, and writes the HTTP response.
 
